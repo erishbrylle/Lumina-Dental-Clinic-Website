@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  FILE: index.html
+  PROJECT: Lumina by Doctor Angelie — Dental Clinic Website
+  DESCRIPTION: Main HTML file — single-page site with smooth
+               scroll navigation. No frameworks, no build tools.
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F4EBD9" />
+
+  <!-- SEO -->
+  <title>Lumina by Doctor Angelie | Gentle Care, Radiant Smiles</title>
+  <meta name="description" content="Lumina by Doctor Angelie Dental Clinic offers professional dental care in Laoac, Pangasinan. Services include cleaning, whitening, braces, veneers, and more. Book your appointment today." />
+  <meta name="keywords" content="dental clinic, Laoac, Pangasinan, dentist, teeth whitening, braces, veneers, Dr. Angelie, Lumina dental" />
+  <meta name="author" content="Lumina by Doctor Angelie" />
+  <link rel="canonical" href="https://luminabydrangelie.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lumina by Doctor Angelie | Gentle Care, Radiant Smiles" />
+  <meta property="og:description" content="Professional dental care in Laoac, Pangasinan. Book your appointment with Dr. Angelie today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://luminabydrangelie.com/" />
+  <meta property="og:image" content="https://luminabydrangelie.com/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lumina by Doctor Angelie | Gentle Care, Radiant Smiles" />
+  <meta name="twitter:description" content="Professional dental care in Laoac, Pangasinan." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="Logos/logo-icon-circle-aqua.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" aria-label="Lumina by Doctor Angelie Dental Clinic — Home">
+        <img src="Logos/logo-horizontal-v2.png" class="navbar__logo-img" alt="Lumina by Doctor Angelie Dental Clinic">
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="#home"     class="nav-link" data-section="home">Home</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#about"    class="nav-link" data-section="about">About</a></li>
+          <li><a href="#booking"  class="nav-link" data-section="booking">Book</a></li>
+          <li><a href="#contact"  class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#booking" class="btn btn--primary navbar__cta" aria-label="Book an Appointment">
+        Book Appointment
+      </a>
+
+      <button class="navbar__hamburger" id="hamburger"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              aria-controls="navMenu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="home" aria-label="Hero section">
+      <!-- Decorative tooth motifs (CSS only) -->
+      <div class="hero__decor hero__decor--1" aria-hidden="true"></div>
+      <div class="hero__decor hero__decor--2" aria-hidden="true"></div>
+      <div class="hero__decor hero__decor--3" aria-hidden="true"></div>
+      <div class="hero__bubbles" aria-hidden="true">
+        <span class="bubble bubble--1"></span>
+        <span class="bubble bubble--2"></span>
+        <span class="bubble bubble--3"></span>
+        <span class="bubble bubble--4"></span>
+        <span class="bubble bubble--5"></span>
+      </div>
+
+      <div class="container hero__content fade-in">
+        <div class="hero__badge">✦ Welcoming New Patients ✦</div>
+        <h1 class="hero__headline">
+          Your Smile Deserves<br />
+          <span class="hero__headline-accent">Radiant Care</span>
+        </h1>
+        <p class="hero__subheadline">
+          Experience gentle, personalized dental care at Lumina.<br />
+          Where every visit feels warm, safe, and leaves you glowing.
+        </p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary btn--lg">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Book an Appointment
+          </a>
+          <a href="#services" class="btn btn--outline btn--lg">
+            Our Services
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="hero__trust" aria-label="Trust indicators">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">⭐</span>
+            <span>Trusted by families</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">🦷</span>
+            <span>9+ dental services</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">📍</span>
+            <span>Laoac, Pangasinan</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero visual: logo tooth -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="tooth-illustration">
+          <img src="Logos/logo-icon-squircle-cream.png" class="hero__tooth-svg" alt="">
+          <div class="tooth-sparkle tooth-sparkle--1">✦</div>
+          <div class="tooth-sparkle tooth-sparkle--2">✦</div>
+          <div class="tooth-sparkle tooth-sparkle--3">✦</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES
+    ============================================================ -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title" id="services-heading">Our Dental Services</h2>
+          <p class="section-subtitle">
+            From preventive care to smile transformations — we offer a full range
+            of services tailored to your comfort and confidence.
+          </p>
+        </div>
+
+        <div class="services__grid">
+
+          <!-- Dental Cleaning -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Dental Cleaning and Prophylaxis">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C8 2 4 5 4 9c0 2.5 1 4.5 2.5 6L8 20h8l1.5-5C19 13.5 20 11.5 20 9c0-4-4-7-8-7z"/>
+                <path d="M9 12h6M12 9v6"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Dental Cleaning &amp; Prophylaxis</h3>
+            <p class="service-card__desc">Professional removal of plaque and tartar for a healthier, fresher smile.</p>
+          </article>
+
+          <!-- Tooth Extraction -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Tooth Extraction">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3C9.2 3 7 5.2 7 8c0 1.8.8 3.3 2 4.3V18a1 1 0 002 0v-2h2v2a1 1 0 002 0v-5.7c1.2-1 2-2.5 2-4.3 0-2.8-2.2-5-5-5z"/>
+                <line x1="9" y1="21" x2="15" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Tooth Extraction</h3>
+            <p class="service-card__desc">Safe and comfortable removal of damaged or problematic teeth.</p>
+          </article>
+
+          <!-- Dental Fillings -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Dental Fillings">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C8.5 2 6 4.5 6 8c0 2 .8 3.8 2 5V19a1 1 0 001 1h6a1 1 0 001-1v-6c1.2-1.2 2-3 2-5 0-3.5-2.5-6-6-6z"/>
+                <path d="M9.5 11.5 Q12 9 14.5 11.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Dental Fillings</h3>
+            <p class="service-card__desc">Restore decayed or damaged teeth using tooth-colored composite materials.</p>
+          </article>
+
+          <!-- Teeth Whitening -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Teeth Whitening">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="2" x2="12" y2="4"/>
+                <line x1="12" y1="20" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="4" y2="12"/>
+                <line x1="20" y1="12" x2="22" y2="12"/>
+                <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/>
+                <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/>
+                <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/>
+                <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Teeth Whitening</h3>
+            <p class="service-card__desc">Brighten your smile with our professional in-clinic whitening treatment.</p>
+          </article>
+
+          <!-- Orthodontic Braces -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Orthodontic Braces">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="8" width="18" height="8" rx="2"/>
+                <line x1="7" y1="8" x2="7" y2="16"/>
+                <line x1="12" y1="8" x2="12" y2="16"/>
+                <line x1="17" y1="8" x2="17" y2="16"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Orthodontic Braces</h3>
+            <p class="service-card__desc">Correct misaligned teeth with traditional metal or ceramic braces.</p>
+          </article>
+
+          <!-- Veneers -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Veneers">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 9C5 6.2 7.2 4 10 4h4c2.8 0 5 2.2 5 5v2c0 2.8-2.2 5-5 5h-4c-2.8 0-5-2.2-5-5V9z"/>
+                <path d="M9 4v12M15 4v12"/>
+                <path d="M5 9h14"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Veneers</h3>
+            <p class="service-card__desc">Thin porcelain shells that transform the appearance of your smile.</p>
+          </article>
+
+          <!-- Root Canal -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Root Canal Treatment">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3C9.5 3 7 5 7 8c0 1.5.5 2.8 1.3 3.8L10 21h4l1.7-9.2C16.5 10.8 17 9.5 17 8c0-3-2.5-5-5-5z"/>
+                <line x1="12" y1="11" x2="12" y2="18"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Root Canal Treatment</h3>
+            <p class="service-card__desc">Save an infected tooth and relieve pain with precise endodontic care.</p>
+          </article>
+
+          <!-- Dentures -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Dentures">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12C4 7.6 7.6 4 12 4s8 3.6 8 8"/>
+                <path d="M4 12c0 2 .8 3.8 2 5.1M20 12c0 2-.8 3.8-2 5.1"/>
+                <path d="M6 17.1C7.5 19 9.6 20 12 20s4.5-1 6-2.9"/>
+                <path d="M8 12v3M12 11v4M16 12v3"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Dentures</h3>
+            <p class="service-card__desc">Comfortable and natural-looking full or partial dentures custom-fitted for you.</p>
+          </article>
+
+          <!-- Pit & Fissure Sealants -->
+          <article class="service-card fade-in" tabindex="0" aria-label="Pit and Fissure Sealants">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C9 2 7 4 7 7c0 1.2.4 2.3 1 3.1V18h8v-7.9c.6-.8 1-1.9 1-3.1 0-3-2-5-5-5z"/>
+                <path d="M9 10.5c1 .8 2 1.2 3 1.2s2-.4 3-1.2"/>
+                <line x1="9" y1="18" x2="15" y2="18"/>
+                <line x1="10" y1="21" x2="14" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Pit &amp; Fissure Sealants</h3>
+            <p class="service-card__desc">Protective coating applied to back teeth to prevent cavities, ideal for kids.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Text column -->
+          <div class="about__text fade-in">
+            <span class="section-label">About the Clinic</span>
+            <h2 class="section-title" id="about-heading">Dentistry With Heart &amp; Precision</h2>
+            <p class="about__lead">
+              At Lumina, we believe every patient deserves to feel comfortable,
+              cared for, and confident in their smile. Our clinic is a warm,
+              welcoming space designed for patients of all ages — from curious
+              children to discerning adults.
+            </p>
+            <p class="about__body">
+              Led by Dr. Angelie Monique N. Bauzon, Lumina is committed to
+              delivering gentle, high-quality dental care to the community of
+              Laoac and beyond. We combine modern techniques with a personal
+              touch — because a visit to the dentist should feel like a visit
+              to a friend who truly cares.
+            </p>
+            <p class="about__body">
+              Our mission is simple: keep your teeth healthy, your smile bright,
+              and your confidence soaring — one appointment at a time.
+            </p>
+
+            <!-- Stats -->
+            <div class="about__stats" aria-label="Clinic highlights">
+              <div class="stat-item">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Years of Experience</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Happy Patients</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">9+</span>
+                <span class="stat-label">Services Offered</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">6</span>
+                <span class="stat-label">Days a Week</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual column -->
+          <div class="about__visual fade-in" aria-hidden="true">
+            <div class="about__card-stack">
+              <div class="about__card about__card--back"></div>
+              <div class="about__card about__card--front">
+                <div class="about__card-inner">
+                  <div class="about__card-icon">🦷</div>
+                  <p class="about__card-quote">
+                    "A healthy smile is the beginning of a happy life."
+                  </p>
+                  <span class="about__card-author">— Dr. Angelie</span>
+                </div>
+              </div>
+              <div class="about__badge about__badge--1">
+                <span>✦</span> Gentle Care
+              </div>
+              <div class="about__badge about__badge--2">
+                <span>✦</span> Family Friendly
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TEAM
+    ============================================================ -->
+    <section class="team" id="team" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">Meet the Doctor</span>
+          <h2 class="section-title" id="team-heading">Your Care Provider</h2>
+          <p class="section-subtitle">Experienced, compassionate, and dedicated to your smile.</p>
+        </div>
+
+        <div class="team__wrapper fade-in">
+          <div class="team-card">
+            <!-- CSS initials avatar -->
+            <div class="team-card__avatar" aria-label="Dr. Angelie Monique N. Bauzon initials">
+              <span class="team-card__initials" aria-hidden="true">AMB</span>
+              <div class="team-card__avatar-ring" aria-hidden="true"></div>
+            </div>
+
+            <div class="team-card__info">
+              <div class="team-card__badge">Dentist &amp; Clinic Owner</div>
+              <h3 class="team-card__name">Dr. Angelie Monique N. Bauzon</h3>
+              <p class="team-card__title-role">D.M.D.</p>
+              <p class="team-card__bio">
+                A passionate and gentle dentist dedicated to providing personalized,
+                high-quality dental care to every patient in Laoac and the surrounding
+                communities. Dr. Angelie founded Lumina with one vision: to make every
+                patient feel safe, respected, and proud of their smile.
+              </p>
+              <div class="team-card__tags" aria-label="Specializations">
+                <span class="tag">Preventive Care</span>
+                <span class="tag">Cosmetic Dentistry</span>
+                <span class="tag">Orthodontics</span>
+                <span class="tag">Pediatric Patients</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOKING
+    ============================================================ -->
+    <section class="booking" id="booking" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">Schedule a Visit</span>
+          <h2 class="section-title" id="booking-heading">Request an Appointment</h2>
+          <p class="section-subtitle">
+            Fill in the form below and we'll confirm your schedule via phone or email.
+          </p>
+        </div>
+
+        <div class="booking__wrapper fade-in">
+          <form
+            class="booking-form"
+            id="bookingForm"
+            action="https://formspree.io/f/mrerzzyw"
+            method="POST"
+            novalidate
+            aria-label="Appointment request form"
+          >
+
+            <!-- Row 1: Name + Phone -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fullName">
+                  Full Name <span class="form-required" aria-label="required">*</span>
+                </label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="e.g. Juan dela Cruz"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="fullName-error"
+                />
+                <span class="form-error" id="fullName-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="phone">
+                  Phone Number <span class="form-required" aria-label="required">*</span>
+                </label>
+                <input
+                  class="form-input"
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="e.g. +63 9XX XXX XXXX"
+                  autocomplete="tel"
+                  required
+                  aria-required="true"
+                  aria-describedby="phone-error"
+                />
+                <span class="form-error" id="phone-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Row 2: Email + Service -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="email">
+                  Email Address <span class="form-required" aria-label="required">*</span>
+                </label>
+                <input
+                  class="form-input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@email.com"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="email-error"
+                />
+                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="service">
+                  Preferred Service <span class="form-required" aria-label="required">*</span>
+                </label>
+                <select
+                  class="form-input form-select"
+                  id="service"
+                  name="service"
+                  required
+                  aria-required="true"
+                  aria-describedby="service-error"
+                >
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="Dental Cleaning &amp; Prophylaxis">Dental Cleaning &amp; Prophylaxis</option>
+                  <option value="Tooth Extraction">Tooth Extraction</option>
+                  <option value="Dental Fillings">Dental Fillings</option>
+                  <option value="Teeth Whitening">Teeth Whitening</option>
+                  <option value="Orthodontic Braces">Orthodontic Braces</option>
+                  <option value="Veneers">Veneers</option>
+                  <option value="Root Canal Treatment">Root Canal Treatment</option>
+                  <option value="Dentures">Dentures</option>
+                  <option value="Pit &amp; Fissure Sealants">Pit &amp; Fissure Sealants</option>
+                </select>
+                <span class="form-error" id="service-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Row 3: Date + Time -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="prefDate">
+                  Preferred Date <span class="form-required" aria-label="required">*</span>
+                </label>
+                <input
+                  class="form-input"
+                  type="date"
+                  id="prefDate"
+                  name="preferredDate"
+                  required
+                  aria-required="true"
+                  aria-describedby="prefDate-error"
+                />
+                <span class="form-error" id="prefDate-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="prefTime">
+                  Preferred Time <span class="form-required" aria-label="required">*</span>
+                </label>
+                <select
+                  class="form-input form-select"
+                  id="prefTime"
+                  name="preferredTime"
+                  required
+                  aria-required="true"
+                  aria-describedby="prefTime-error"
+                >
+                  <option value="" disabled selected>Select a time slot…</option>
+                  <option value="Morning (9:00 AM – 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                  <option value="Afternoon (12:00 PM – 3:00 PM)">Afternoon (12:00 PM – 3:00 PM)</option>
+                  <option value="Late Afternoon (3:00 PM – 6:00 PM)">Late Afternoon (3:00 PM – 6:00 PM)</option>
+                </select>
+                <span class="form-error" id="prefTime-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group form-group--full">
+              <label class="form-label" for="message">
+                Message / Notes <span class="form-optional">(optional)</span>
+              </label>
+              <textarea
+                class="form-input form-textarea"
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Any concerns, allergies, or special requests we should know about?"
+                aria-describedby="message-hint"
+              ></textarea>
+              <span class="form-hint" id="message-hint">Optional — share anything that helps us prepare for your visit.</span>
+            </div>
+
+            <!-- Submit -->
+            <div class="form-group form-group--full form-group--submit">
+              <button type="submit" class="btn btn--primary btn--lg btn--full" id="submitBtn">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Request Appointment
+              </button>
+              <p class="form-note">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                We are closed every <strong>Tuesday</strong>. We will confirm your appointment via phone or email.
+              </p>
+            </div>
+
+          </form>
+
+          <!-- Success message (hidden by default) -->
+          <div class="form-success" id="formSuccess" role="alert" aria-live="assertive" aria-hidden="true">
+            <div class="form-success__icon" aria-hidden="true">🦷</div>
+            <h3 class="form-success__title">Appointment Request Sent!</h3>
+            <p class="form-success__body">
+              Thank you! We've received your request and will confirm your appointment
+              via phone or email shortly. We look forward to seeing you soon!
+            </p>
+            <button class="btn btn--outline" id="newRequestBtn" type="button">
+              Submit Another Request
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">Find Us</span>
+          <h2 class="section-title" id="contact-heading">Get in Touch</h2>
+          <p class="section-subtitle">We're here to answer any questions you may have about your dental care.</p>
+        </div>
+
+        <div class="contact__grid fade-in">
+
+          <!-- Contact info -->
+          <div class="contact__info">
+            <ul class="contact__list" role="list">
+              <li class="contact__item">
+                <div class="contact__item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <strong class="contact__item-label">Address</strong>
+                  <address class="contact__item-value">
+                    Calaoagan,<br />Laoac, Pangasinan
+                  </address>
+                </div>
+              </li>
+
+              <li class="contact__item">
+                <div class="contact__item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.64a16 16 0 006.29 6.29l1.44-1.44a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                </div>
+                <div>
+                  <strong class="contact__item-label">Phone</strong>
+                  <a class="contact__item-value contact__link" href="tel:+639661741485">
+                    +63 966 174 1485
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact__item">
+                <div class="contact__item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <strong class="contact__item-label">Email</strong>
+                  <a class="contact__item-value contact__link" href="mailto:erishbrylle@gmail.com">
+                    erishbrylle@gmail.com
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact__item">
+                <div class="contact__item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <strong class="contact__item-label">Clinic Hours</strong>
+                  <p class="contact__item-value">
+                    Mon, Wed–Sun: 9:00 AM – 6:00 PM<br />
+                    <span class="contact__closed">Tue: Closed</span>
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <!-- Social links -->
+            <div class="contact__social" aria-label="Social media links">
+              <a href="https://www.facebook.com/profile.php?id=61572338704582" class="social-link" aria-label="Lumina on Facebook" rel="noopener noreferrer" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                </svg>
+                Facebook
+              </a>
+              <a href="#" class="social-link" aria-label="Lumina on Instagram" rel="noopener noreferrer" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                Instagram
+              </a>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="contact__map">
+            <a class="map-placeholder"
+               href="https://maps.app.goo.gl/aShbcj5mimCyEv8o7"
+               target="_blank"
+               rel="noopener noreferrer"
+               role="region"
+               aria-label="View Lumina by Doctor Angelie on Google Maps (opens in new tab)">
+              <div class="map-placeholder__inner">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <p>View on Google Maps</p>
+                <small>Click to open our location in Google Maps</small>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo" aria-label="Lumina by Doctor Angelie — back to top">
+            <img src="Logos/logo-icon-circle-aqua.png" alt="" aria-hidden="true" width="40" height="40">
+            <span>LUMINA <em>by Doctor Angelie</em></span>
+          </a>
+          <p class="footer__tagline">Gentle Care, Radiant Smiles</p>
+          <p class="footer__desc">
+            A warm and welcoming dental clinic in the heart of Laoac, Pangasinan —
+            where your smile is our priority.
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <h4 class="footer__nav-title">Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#team">Our Doctor</a></li>
+            <li><a href="#booking">Book Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <h4 class="footer__nav-title">Contact</h4>
+          <p>Calaoagan, Laoac, Pangasinan</p>
+          <p><a href="tel:+639661741485">+63 966 174 1485</a></p>
+          <p><a href="mailto:erishbrylle@gmail.com">erishbrylle@gmail.com</a></p>
+          <p class="footer__hours">Mon, Wed–Sun: 9AM–6PM · Tue: Closed</p>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2025 Lumina by Doctor Angelie Dental Clinic. Dr. Angelie Bauzon, D.M.D. All rights reserved.
+        </p>
+        <p class="footer__made">
+          Crafted with care for your smile. 🦷
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

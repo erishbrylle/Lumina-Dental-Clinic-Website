@@ -1,0 +1,4 @@
+# netlify.toml — Lumina by Doctor Angelie
+
+[functions]
+  directory = "netlify/functions"

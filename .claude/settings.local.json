@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\erish\\\\Desktop\\\\Dental Clinic\")",
+      "Bash(npx ccusage *)",
+      "Bash(dir C:\\\\Users\\\\erish\\\\Desktop\\\\Dental Clinic\\\\Logos *)",
+      "Bash(Rename-Item \"Gemini_Generated_Image_4qg8ql4qg8ql4qg8.png\" \"logo-lettermark.png\")",
+      "Bash(Rename-Item \"Gemini_Generated_Image_80jwps80jwps80jw.png\" \"logo-icon-squircle-cream.png\")",
+      "Bash(Rename-Item \"Gemini_Generated_Image_bmcgecbmcgecbmcg.png\" \"logo-icon-squircle-aqua.png\")",
+      "Bash(Rename-Item \"Gemini_Generated_Image_kmkq3ukmkq3ukmkq.png\" \"logo-horizontal-v1.png\")",
+      "Bash(Rename-Item \"Gemini_Generated_Image_oj36z9oj36z9oj36.png\" \"logo-horizontal-v2.png\")",
+      "Bash(npm list *)",
+      "Bash(node -e ' *)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}

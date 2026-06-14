@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Aqua circle background -->
+  <circle cx="50" cy="50" r="50" fill="#6BB6C8"/>
+  <!-- White italic serif L -->
+  <text x="18" y="80"
+        font-family="Georgia,'Times New Roman',serif"
+        font-style="italic"
+        font-size="74"
+        fill="white">L</text>
+  <!-- Coral 4-pointed sparkle (upper-right, beside L serif) -->
+  <path d="M73,18 C74,24 76,25 82,28 C76,31 74,32 73,38 C72,32 70,31 64,28 C70,25 72,24 73,18Z"
+        fill="#FF8B7A"/>
+</svg>
